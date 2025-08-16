@@ -1,0 +1,476 @@
+{
+  "query": "machine learning deepseek",
+  "timestamp": "2025-08-16T10:37:29.145Z",
+  "totalPapers": 39,
+  "papers": [
+    {
+      "id": "CrossRef-1755340616655-ygq9y78w4",
+      "title": "DeepSeek vs. ChatGPT vs. Claude: A comparative study for scientific computing and scientific machine learning tasks",
+      "authors": "Qile Jiang, Zhiwei Gao, George Em Karniadakis",
+      "venue": "Theoretical and Applied Mechanics Letters",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.taml.2025.100583",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 8
+    },
+    {
+      "id": "CrossRef-1755340616655-j03859txw",
+      "title": "A Survey of DeepSeek Models",
+      "authors": "Fnu Neha, Deepshikha Bhati",
+      "venue": "Institute of Electrical and Electronics Engineers (IEEE)",
+      "year": 2025,
+      "url": "https://doi.org/10.36227/techrxiv.173896582.25938392/v1",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 5
+    },
+    {
+      "id": "CrossRef-1755340616655-2nxoi9jib",
+      "title": "DeepSeek: Revolutionising the AI industry",
+      "authors": "Richard Li",
+      "venue": "LegalOne Global Limited",
+      "year": 2025,
+      "url": "https://doi.org/10.62436/a-1740063218021",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 1
+    },
+    {
+      "id": "arXiv-1755340616655-ponc0frx9",
+      "title": "Memory Analysis on the Training Course of DeepSeek Models",
+      "authors": "Ping Zhang, Lei Su",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2502.07846v1"
+      ],
+      "abstract": "We present a theoretical analysis of GPU memory consumption during the training of DeepSeek models such as DeepSeek-v2 and DeepSeek-v3. Our primary objective is to clarify the device-level memory requirements associated with various distributed training configurations. Specifically, we examine critical factors influencing memory usage, including micro-batch size, activation recomputation policies, 3D parallelism, and ZeRO optimizations. It is important to emphasize that the training policies discussed in this report are not representative of DeepSeek's official configurations. Instead, they are explored to provide a deeper understanding of memory dynamics in training of large-scale mixture-of-experts model.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-x6kclbgzr",
+      "title": "Quantitative Analysis of Performance Drop in DeepSeek Model Quantization",
+      "authors": "Enbo Zhao, Yi Shen, Shuming Shi, Jieyun Huang, Zhihao Chen, Ning Wang, Siqi Xiao, Jian Zhang, Kai Wang, Shiguo Lian",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2505.02390v2"
+      ],
+      "abstract": "Recently, there is a high demand for deploying DeepSeek-R1 and V3 locally, possibly because the official service often suffers from being busy and some organizations have data privacy concerns. While single-machine deployment offers infrastructure simplicity, the models' 671B FP8 parameter configuration exceeds the practical memory limits of a standard 8-GPU machine. Quantization is a widely used technique that helps reduce model memory consumption. However, it is unclear what the performance of DeepSeek-R1 and V3 will be after being quantized. This technical report presents the first quantitative evaluation of multi-bitwidth quantization across the complete DeepSeek model spectrum. Key findings reveal that 4-bit quantization maintains little performance degradation versus FP8 while enabling single-machine deployment on standard NVIDIA GPU devices. We further propose DQ3_K_M, a dynamic 3-bit quantization method that significantly outperforms traditional Q3_K_M variant on various benchmarks, which is also comparable with 4-bit quantization (Q4_K_M) approach in most tasks. Moreover, DQ3_K_M supports single-machine deployment configurations for both NVIDIA H100/A100 and Huawei 910B. Our implementation of DQ3\\_K\\_M is released at https://github.com/UnicomAI/DeepSeek-Eval, containing optimized 3-bit quantized variants of both DeepSeek-R1 and DeepSeek-V3.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-egulsdcqd",
+      "title": "Token-Hungry, Yet Precise: DeepSeek R1 Highlights the Need for Multi-Step Reasoning Over Speed in MATH",
+      "authors": "Evgenii Evstafev",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2501.18576v1"
+      ],
+      "abstract": "This study investigates the performance of the DeepSeek R1 language model on 30 challenging mathematical problems derived from the MATH dataset, problems that previously proved unsolvable by other models under time constraints. Unlike prior work, this research removes time limitations to explore whether DeepSeek R1's architecture, known for its reliance on token-based reasoning, can achieve accurate solutions through a multi-step process. The study compares DeepSeek R1 with four other models (gemini-1.5-flash-8b, gpt-4o-mini-2024-07-18, llama3.1:8b, and mistral-8b-latest) across 11 temperature settings. Results demonstrate that DeepSeek R1 achieves superior accuracy on these complex problems but generates significantly more tokens than other models, confirming its token-intensive approach. The findings highlight a trade-off between accuracy and efficiency in mathematical problem-solving with large language models: while DeepSeek R1 excels in accuracy, its reliance on extensive token generation may not be optimal for applications requiring rapid responses. The study underscores the importance of considering task-specific requirements when selecting an LLM and emphasizes the role of temperature settings in optimizing performance.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-4en67hvik",
+      "title": "DeepSeek on a Trip: Inducing Targeted Visual Hallucinations via Representation Vulnerabilities",
+      "authors": "Chashi Mahiul Islam, Samuel Jacob Chacko, Preston Horne, Xiuwen Liu",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2502.07905v1"
+      ],
+      "abstract": "Multimodal Large Language Models (MLLMs) represent the cutting edge of AI technology, with DeepSeek models emerging as a leading open-source alternative offering competitive performance to closed-source systems. While these models demonstrate remarkable capabilities, their vision-language integration mechanisms introduce specific vulnerabilities. We implement an adapted embedding manipulation attack on DeepSeek Janus that induces targeted visual hallucinations through systematic optimization of image embeddings. Through extensive experimentation across COCO, DALL-E 3, and SVIT datasets, we achieve hallucination rates of up to 98.0% while maintaining high visual fidelity (SSIM > 0.88) of the manipulated images on open-ended questions. Our analysis demonstrates that both 1B and 7B variants of DeepSeek Janus are susceptible to these attacks, with closed-form evaluation showing consistently higher hallucination rates compared to open-ended questioning. We introduce a novel multi-prompt hallucination detection framework using LLaMA-3.1 8B Instruct for robust evaluation. The implications of these findings are particularly concerning given DeepSeek's open-source nature and widespread deployment potential. This research emphasizes the critical need for embedding-level security measures in MLLM deployment pipelines and contributes to the broader discussion of responsible AI implementation.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-pz498mm94",
+      "title": "Quantifying the Capability Boundary of DeepSeek Models: An Application-Driven Performance Analysis",
+      "authors": "Kaikai Zhao, Zhaoxiang Liu, Xuejiao Lei, Jiaojiao Zhao, Zhenhong Long, Zipeng Wang, Ning Wang, Meijuan An, Qingliang Meng, Peijun Yang, Minjie Hua, Chaoyang Ma, Wen Liu, Kai Wang, Shiguo Lian",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2502.11164v5"
+      ],
+      "abstract": "DeepSeek-R1, known for its low training cost and exceptional reasoning capabilities, has achieved state-of-the-art performance on various benchmarks. However, detailed evaluations for DeepSeek Series models from the perspective of real-world applications are lacking, making it challenging for users to select the most suitable DeepSeek models for their specific needs. To address this gap, we presents the first comprehensive evaluation of the DeepSeek and its related models (including DeepSeek-V3, DeepSeek-R1, DeepSeek-R1-Distill-Qwen series, DeepSeek-R1-Distill-Llama series, their corresponding 4-bit quantized models, and the reasoning model QwQ-32B) using our enhanced A-Eval benchmark, A-Eval-2.0. Our systematic analysis reveals several key insights: (1) Given identical model architectures and training data, larger parameter models demonstrate superior performance, aligning with the scaling law. However, smaller models may achieve enhanced capabilities when employing optimized training strategies and higher-quality data; (2) Reasoning-enhanced model show significant performance gains in logical reasoning tasks but may underperform in text understanding and generation tasks; (3) As the data difficulty increases, distillation or reasoning enhancements yield higher performance gains for the models. Interestingly, reasoning enhancements can even have a negative impact on simpler problems; (4) Quantization impacts different capabilities unevenly, with significant drop on logical reasoning and minimal impact on text generation. Based on these results and findings, we design an model selection handbook enabling users to select the most cost-effective models without efforts.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-th1l9186z",
+      "title": "Challenges in Ensuring AI Safety in DeepSeek-R1 Models: The Shortcomings of Reinforcement Learning Strategies",
+      "authors": "Manojkumar Parmar, Yuvaraj Govindarajulu",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2501.17030v1"
+      ],
+      "abstract": "Large Language Models (LLMs) have achieved remarkable progress in reasoning, alignment, and task-specific performance. However, ensuring harmlessness in these systems remains a critical challenge, particularly in advanced models like DeepSeek-R1. This paper examines the limitations of Reinforcement Learning (RL) as the primary approach for reducing harmful outputs in DeepSeek-R1 and compares it with Supervised Fine-Tuning (SFT). While RL improves reasoning capabilities, it faces challenges such as reward hacking, generalization failures, language mixing, and high computational costs. We propose hybrid training approaches combining RL and SFT to achieve robust harmlessness reduction. Usage recommendations and future directions for deploying DeepSeek-R1 responsibly are also presented.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-hx8cyzcgw",
+      "title": "Think Inside the JSON: Reinforcement Strategy for Strict LLM Schema Adherence",
+      "authors": "Bhavik Agarwal, Ishan Joshi, Viktoria Rojkova",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2502.14905v1"
+      ],
+      "abstract": "In this paper, we address the challenge of enforcing strict schema adherence in large language model (LLM) generation by leveraging LLM reasoning capabilities. Building on the DeepSeek R1 reinforcement learning framework, our approach trains structured reasoning skills of a 1.5B parameter model through a novel pipeline that combines synthetic reasoning dataset construction with custom reward functions under Group Relative Policy Optimization (GRPO). Specifically, we first perform R1 reinforcement learning on a 20K sample unstructured-to-structured dataset, mirroring the original DeepSeek R1 methods, to establish core reasoning abilities. Subsequently, we performed supervised fine-tuning on a separate 10K reasoning sample dataset, focusing on refining schema adherence for downstream tasks. Despite the relatively modest training scope, requiring approximately 20 hours on an 8xH100 GPU cluster for GRPO training and 3 hours on 1xA100 for SFT, our model demonstrates robust performance in enforcing schema consistency. We compare our ThinkJSON approach against the original DeepSeek R1 (671B), distilled versions of DeepSeek R1 (Qwen-1.5B and Qwen-7B), and Gemini 2.0 Flash (70B), showcasing its effectiveness in real-world applications. Our results underscore the practical utility of a resource-efficient framework for schema-constrained text generation.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-7zsk6y8z6",
+      "title": "A Review of DeepSeek Models' Key Innovative Techniques",
+      "authors": "Chengen Wang, Murat Kantarcioglu",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2503.11486v1"
+      ],
+      "abstract": "DeepSeek-V3 and DeepSeek-R1 are leading open-source Large Language Models (LLMs) for general-purpose tasks and reasoning, achieving performance comparable to state-of-the-art closed-source models from companies like OpenAI and Anthropic -- while requiring only a fraction of their training costs. Understanding the key innovative techniques behind DeepSeek's success is crucial for advancing LLM research. In this paper, we review the core techniques driving the remarkable effectiveness and efficiency of these models, including refinements to the transformer architecture, innovations such as Multi-Head Latent Attention and Mixture of Experts, Multi-Token Prediction, the co-design of algorithms, frameworks, and hardware, the Group Relative Policy Optimization algorithm, post-training with pure reinforcement learning and iterative training alternating between supervised fine-tuning and reinforcement learning. Additionally, we identify several open questions and highlight potential research opportunities in this rapidly advancing field.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-57r7bp2mm",
+      "title": "How Effective Is Constitutional AI in Small LLMs? A Study on DeepSeek-R1 and Its Peers",
+      "authors": "Antonio-Gabriel Chacón Menke, Phan Xuan Tan",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2503.17365v2"
+      ],
+      "abstract": "Recent incidents highlight safety risks in Large Language Models (LLMs), motivating research into alignment methods like Constitutional AI (CAI). This paper explores CAI's self-critique mechanism on small, uncensored 7-9B parameter models: DeepSeek-R1-8B, Gemma-2-9B, Llama 3.1-8B, and Qwen2.5-7B. We show that while Llama-based models exhibited significant harm reduction through self-critique, other architectures demonstrated less improvement in harm detection after abliteration. These results suggest CAI's effectiveness may vary depending on model architecture and reasoning capabilities.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-mwlow70rh",
+      "title": "Multimodal Large Language Models for Image, Text, and Speech Data Augmentation: A Survey",
+      "authors": "Ranjan Sapkota, Shaina Raza, Maged Shoman, Achyut Paudel, Manoj Karkee",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2501.18648v2"
+      ],
+      "abstract": "In the past five years, research has shifted from traditional Machine Learning (ML) and Deep Learning (DL) approaches to leveraging Large Language Models (LLMs) , including multimodality, for data augmentation to enhance generalization, and combat overfitting in training deep convolutional neural networks. However, while existing surveys predominantly focus on ML and DL techniques or limited modalities (text or images), a gap remains in addressing the latest advancements and multi-modal applications of LLM-based methods. This survey fills that gap by exploring recent literature utilizing multimodal LLMs to augment image, text, and audio data, offering a comprehensive understanding of these processes. We outlined various methods employed in the LLM-based image, text and speech augmentation, and discussed the limitations identified in current approaches. Additionally, we identified potential solutions to these limitations from the literature to enhance the efficacy of data augmentation practices using multimodal LLMs. This survey serves as a foundation for future research, aiming to refine and expand the use of multimodal LLMs in enhancing dataset quality and diversity for deep learning applications. (Surveyed Paper GitHub Repo: https://github.com/WSUAgRobotics/data-aug-multi-modal-llm. Keywords: LLM data augmentation, Grok text data augmentation, DeepSeek image data augmentation, Grok speech data augmentation, GPT audio augmentation, voice augmentation, DeepSeek for data augmentation, DeepSeek R1 text data augmentation, DeepSeek R1 image augmentation, Image Augmentation using LLM, Text Augmentation using LLM, LLM data augmentation for deep learning applications)",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-00lfkr1s8",
+      "title": "SRPO: A Cross-Domain Implementation of Large-Scale Reinforcement Learning on LLM",
+      "authors": "Xiaojiang Zhang, Jinghui Wang, Zifei Cheng, Wenhao Zhuang, Zheng Lin, Minglei Zhang, Shaojie Wang, Yinghan Cui, Chao Wang, Junyi Peng, Shimiao Jiang, Shiqi Kuang, Shouyu Yin, Chaohang Wen, Haotian Zhang, Bin Chen, Bing Yu",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2504.14286v2"
+      ],
+      "abstract": "Recent advances of reasoning models, exemplified by OpenAI's o1 and DeepSeek's R1, highlight the significant potential of Reinforcement Learning (RL) to enhance the reasoning capabilities of Large Language Models (LLMs). However, replicating these advancements across diverse domains remains challenging due to limited methodological transparency. In this work, we present two-Staged history-Resampling Policy Optimization (SRPO), which surpasses the performance of DeepSeek-R1-Zero-32B on the AIME24 and LiveCodeBench benchmarks. SRPO achieves this using the same base model as DeepSeek (i.e. Qwen2.5-32B), using only about 1/10 of the training steps required by DeepSeek-R1-Zero-32B, demonstrating superior efficiency. Building upon Group Relative Policy Optimization (GRPO), we introduce two key methodological innovations: (1) a two-stage cross-domain training paradigm designed to balance the development of mathematical reasoning and coding proficiency, and (2) History Resampling (HR), a technique to address ineffective samples. Our comprehensive experiments validate the effectiveness of our approach, offering valuable insights into scaling LLM reasoning capabilities across diverse tasks.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-ws69jwxjw",
+      "title": "Brief analysis of DeepSeek R1 and its implications for Generative AI",
+      "authors": "Sarah Mercer, Samuel Spillard, Daniel P. Martin",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2502.02523v3"
+      ],
+      "abstract": "In late January 2025, DeepSeek released their new reasoning model (DeepSeek R1); which was developed at a fraction of the cost yet remains competitive with OpenAI's models, despite the US's GPU export ban. This report discusses the model, and what its release means for the field of Generative AI more widely. We briefly discuss other models released from China in recent weeks, their similarities; innovative use of Mixture of Experts (MoE), Reinforcement Learning (RL) and clever engineering appear to be key factors in the capabilities of these models. This think piece has been written to a tight timescale, providing broad coverage of the topic, and serves as introductory material for those looking to understand the model's technical advancements, as well as its place in the ecosystem. Several further areas of research are identified.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-jrh2gls3z",
+      "title": "Understanding R1-Zero-Like Training: A Critical Perspective",
+      "authors": "Zichen Liu, Changyu Chen, Wenjun Li, Penghui Qi, Tianyu Pang, Chao Du, Wee Sun Lee, Min Lin",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2503.20783v1"
+      ],
+      "abstract": "DeepSeek-R1-Zero has shown that reinforcement learning (RL) at scale can directly enhance the reasoning capabilities of LLMs without supervised fine-tuning. In this work, we critically examine R1-Zero-like training by analyzing its two core components: base models and RL. We investigate a wide range of base models, including DeepSeek-V3-Base, to understand how pretraining characteristics influence RL performance. Our analysis reveals that DeepSeek-V3-Base already exhibit ''Aha moment'', while Qwen2.5 base models demonstrate strong reasoning capabilities even without prompt templates, suggesting potential pretraining biases. Additionally, we identify an optimization bias in Group Relative Policy Optimization (GRPO), which artificially increases response length (especially for incorrect outputs) during training. To address this, we introduce Dr. GRPO, an unbiased optimization method that improves token efficiency while maintaining reasoning performance. Leveraging these insights, we present a minimalist R1-Zero recipe that achieves 43.3% accuracy on AIME 2024 with a 7B base model, establishing a new state-of-the-art. Our code is available at https://github.com/sail-sg/understand-r1-zero.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-ip0l55isd",
+      "title": "Light-R1: Curriculum SFT, DPO and RL for Long COT from Scratch and Beyond",
+      "authors": "Liang Wen, Yunke Cai, Fenrui Xiao, Xin He, Qi An, Zhenyu Duan, Yimin Du, Junchen Liu, Lifu Tang, Xiaowei Lv, Haosheng Zou, Yongchao Deng, Shousheng Jia, Xiangzheng Zhang",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2503.10460v4"
+      ],
+      "abstract": "This paper introduces Light-R1, an open-source suite for training long reasoning models using reproducible and cost-effective methodology. Given the proprietary nature of data used in the DeepSeek-R1 series, we develop an alternative approach leveraging exclusively public data and models. Our curriculum training progressively increases data difficulty, combined with multi-staged post-training. Our Light-R1-32B model, trained from Qwen2.5-32B-Instruct, outperforms DeepSeek-R1-Distill-Qwen-32B in math reasoning. Experimental results show that this curriculum approach becomes more effective when distinct, diverse datasets are available for different training stages: fine-tuning DeepSeek-R1-Distilled models (pre-tuned by DeepSeek team on proprietary data) with 3,000 challenging examples from our curriculum dataset yielded state-of-the-art 7B and 14B models, while the 32B model, Light-R1-32B-DS performed comparably to QwQ-32B and DeepSeek-R1. Furthermore, we extend our work by applying GRPO on long reasoning models. Our final Light-R1-14B-DS achieves SOTA performance among 14B models in math, with AIME24 & 25 scores of 74.0 and 60.2 respectively, surpassing many 32B models and DeepSeek-R1-Distill-Llama-70B. Despite math-focused training, Light-R1-14B-DS demonstrates strong cross-domain generalization. Light-R1 represents a significant advancement in making sophisticated reasoning models more accessible and implementable in real-world applications. Our models, training data and code have been made available at https://github.com/Qihoo360/Light-R1.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-fa29f71d4",
+      "title": "TransMLA: Multi-Head Latent Attention Is All You Need",
+      "authors": "Fanxu Meng, Pingzhi Tang, Xiaojuan Tang, Zengwei Yao, Xing Sun, Muhan Zhang",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2502.07864v5"
+      ],
+      "abstract": "In this paper, we present TransMLA, a framework that seamlessly converts any GQA-based pre-trained model into an MLA-based model. Our approach enables direct compatibility with DeepSeek's codebase, allowing these models to fully leverage DeepSeek-specific optimizations such as vLLM and SGlang. By compressing 93% of the KV cache in LLaMA-2-7B, TransMLA achieves a 10.6x inference speedup at an 8K context length while preserving meaningful output quality. Additionally, the model requires only 6 billion tokens for fine-tuning to regain performance on par with the original across multiple benchmarks. TransMLA offers a practical solution for migrating GQA-based models to the MLA structure. When combined with DeepSeek's advanced features, such as FP8 quantization and Multi-Token Prediction, even greater inference acceleration can be realized.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-2bmdyzy6f",
+      "title": "Benchmarking LLM for Code Smells Detection: OpenAI GPT-4.0 vs DeepSeek-V3",
+      "authors": "Ahmed R. Sadik, Siddhata Govind",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2504.16027v1"
+      ],
+      "abstract": "Determining the most effective Large Language Model for code smell detection presents a complex challenge. This study introduces a structured methodology and evaluation matrix to tackle this issue, leveraging a curated dataset of code samples consistently annotated with known smells. The dataset spans four prominent programming languages Java, Python, JavaScript, and C++; allowing for cross language comparison. We benchmark two state of the art LLMs, OpenAI GPT 4.0 and DeepSeek-V3, using precision, recall, and F1 score as evaluation metrics. Our analysis covers three levels of detail: overall performance, category level performance, and individual code smell type performance. Additionally, we explore cost effectiveness by comparing the token based detection approach of GPT 4.0 with the pattern-matching techniques employed by DeepSeek V3. The study also includes a cost analysis relative to traditional static analysis tools such as SonarQube. The findings offer valuable guidance for practitioners in selecting an efficient, cost effective solution for automated code smell detection",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-czfwhxpf5",
+      "title": "Evaluation is All You Need: Strategic Overclaiming of LLM Reasoning Capabilities Through Evaluation Design",
+      "authors": "Lin Sun, Weihong Lin, Jinzhu Wu, Yongfu Zhu, Xiaoqi Jian, Guangxiang Zhao, Change Jia, Linglin Zhang, Sai-er Hu, Yuhan Wu, Xiangzheng Zhang",
+      "venue": "arXiv",
+      "year": 2025,
+      "url": [
+        "http://arxiv.org/abs/2506.04734v2"
+      ],
+      "abstract": "Reasoning models represented by the Deepseek-R1-Distill series have been widely adopted by the open-source community due to their strong performance in mathematics, science, programming, and other domains. However, our study reveals that their benchmark evaluation results are subject to significant fluctuations caused by various factors. Subtle differences in evaluation conditions can lead to substantial variations in results. Similar phenomena are observed in other open-source inference models fine-tuned based on the Deepseek-R1-Distill series, as well as in the QwQ-32B model, making their claimed performance improvements difficult to reproduce reliably. Therefore, we advocate for the establishment of a more rigorous paradigm for model performance evaluation and present our empirical assessments of the Deepseek-R1-Distill series models.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "CrossRef-1755340616655-s3jmigsdn",
+      "title": "A Framework for Multimodal Document Intelligence and Fraud Prevention: Leveraging AI and Machine Learning-Enabled Device for Enhanced Decision-Making (Powered by DeepSeek-R1 and AI Agents)",
+      "authors": "Tikhnadhi Kamlakshya, Ashish Hota",
+      "venue": "Center for Open Science",
+      "year": 2025,
+      "url": "https://doi.org/10.31219/osf.io/g5hw7_v1",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    },
+    {
+      "id": "CrossRef-1755340616655-nhysmc905",
+      "title": "Design and Implementation of the DeepSeek-based Smart Village Doctor Platform",
+      "authors": "Zuyue Shang, Xiaodong Zhang, Xiaonan Wang, Yuqiao Song, Siyao Ning, Shengxin Bi, Yingbo Chai",
+      "venue": "2025 5th International Conference on Machine Learning and Intelligent Systems Engineering (MLISE)",
+      "year": 2025,
+      "url": "https://doi.org/10.1109/mlise66443.2025.11100225",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    },
+    {
+      "id": "CrossRef-1755340616655-7jrf3wmty",
+      "title": "IDDF2025-ABS-0313 Comparative analysis of deepseek and traditional machine learning for constructing clinical predictive models of washed microbiota transplantation on ulcerative colitis",
+      "authors": "Sheng Zhang, Xinyi Heng, Rui Wang, Faming Zhang",
+      "venue": "Clinical Gastroenterology",
+      "year": 2025,
+      "url": "https://doi.org/10.1136/gutjnl-2025-iddf.265",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    },
+    {
+      "id": "CrossRef-1755340616655-sucvve4wr",
+      "title": "Addendum: DeepSeek vs. ChatGPT vs. Claude: A Comparative Study for Scientific Computing and Scientific Machine Learning Tasks",
+      "authors": "Qile Jiang, Zhiwei Gao, George Em Karniadakis",
+      "venue": "Theoretical and Applied Mechanics Letters",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.taml.2025.100610",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    },
+    {
+      "id": "CrossRef-1755340616655-c4eugapoz",
+      "title": "A Hybrid Deep Reinforcement Learning Framework for Uav-Based Railway Inspection with Deepseek Integration",
+      "authors": "chao wang",
+      "venue": "Elsevier BV",
+      "year": 2025,
+      "url": "https://doi.org/10.2139/ssrn.5385351",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    },
+    {
+      "id": "CrossRef-1755340616655-y8j9wvyra",
+      "title": "Pre-operative T-stage discrimination in gallbladder cancer using machine learning and DeepSeek-R1",
+      "authors": "Joongwon Chae, Zhenyu Wang, Duanpo Wu, Lian Zhang, Alexander Tuzikov, Magrupov Talat Madiyevich, Min Xu, Dongmei Yu, Peiwu Qin",
+      "venue": "Frontiers in Oncology",
+      "year": 2025,
+      "url": "https://doi.org/10.3389/fonc.2025.1613462",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    },
+    {
+      "id": "CrossRef-1755340616655-aspikhk58",
+      "title": "DeepSeek: Transforming the Foundations of Education",
+      "authors": "Xiaoming Zhai",
+      "venue": "MDPI AG",
+      "year": 2025,
+      "url": "https://doi.org/10.20944/preprints202503.1776.v1",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    },
+    {
+      "id": "CrossRef-1755340616655-vvntn4nf6",
+      "title": "Is DeepSeek a Metacognition AI?",
+      "authors": "Ronaldo Mota",
+      "venue": "Qeios Ltd",
+      "year": 2025,
+      "url": "https://doi.org/10.32388/pj3pom",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    },
+    {
+      "id": "CrossRef-1755340616655-u877jpg9p",
+      "title": "Implementasi Support Vector Machine untuk Analisis Sentimen Aplikasi Deepseek",
+      "authors": "Brilian Prilindaputra, Dinda Rima Rachcita Putri, Nurissaidah Ulinnuha",
+      "venue": "INTEGER: Journal of Information Technology",
+      "year": 2025,
+      "url": "https://doi.org/10.31284/j.integer.2024.v10i1.7541",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    },
+    {
+      "id": "CrossRef-1755340616655-uqhhd8zkk",
+      "title": "Comparing ChatGPT and DeepSeek in Addressing Misconceptions about Physics Concepts",
+      "authors": "Konstantinos T. Kotsis",
+      "venue": "European Journal of Contemporary Education and E-Learning",
+      "year": 2025,
+      "url": "https://doi.org/10.59324/ejceel.2025.3(2).17",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    },
+    {
+      "id": "CrossRef-1755340616655-e22ef3abn",
+      "title": "Review of: \"Is DeepSeek a Metacognition AI?\"",
+      "authors": "Hiroshi Honda",
+      "venue": "Qeios Ltd",
+      "year": 2025,
+      "url": "https://doi.org/10.32388/9o8bh4",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    },
+    {
+      "id": "CrossRef-1755340616655-te5a7dbcm",
+      "title": "The Mathematics of DeepSeek-R1: Theoretical Foundations and Comparative Analysis",
+      "authors": "Miquel Noguer I Alonso",
+      "venue": "Elsevier BV",
+      "year": 2025,
+      "url": "https://doi.org/10.2139/ssrn.5107732",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    },
+    {
+      "id": "CrossRef-1755340616655-5lioa5sop",
+      "title": "WarehouseGame Training Framework: A Gamified Logistics Training System Integrating ChatGPT, DeepSeek and Grok for Adaptive Learning",
+      "authors": "Juan José Romero Marras, Luis De la Torre Cubillo, Dictino Chaos García",
+      "venue": "MDPI AG",
+      "year": 2025,
+      "url": "https://doi.org/10.20944/preprints202505.0520.v1",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    },
+    {
+      "id": "CrossRef-1755340616655-x4qvp06t6",
+      "title": "DeepSeek: A Reality Check Point in AI Wars",
+      "authors": "Mehmet FIRAT",
+      "venue": "ResearchHub Technologies, Inc.",
+      "year": 2025,
+      "url": "https://doi.org/10.55277/researchhub.zse5i7cz.1",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    },
+    {
+      "id": "CrossRef-1755340616655-0732im3yn",
+      "title": "DeepSeek and the Evolution of Generative AI",
+      "authors": "Edi Supriyadi",
+      "venue": "Elsevier BV",
+      "year": 2025,
+      "url": "https://doi.org/10.2139/ssrn.5113178",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    },
+    {
+      "id": "arXiv-1755340616655-uy007ibvc",
+      "title": "DeepSeek-Prover-V1.5: Harnessing Proof Assistant Feedback for Reinforcement Learning and Monte-Carlo Tree Search",
+      "authors": "Huajian Xin, Z. Z. Ren, Junxiao Song, Zhihong Shao, Wanjia Zhao, Haocheng Wang, Bo Liu, Liyue Zhang, Xuan Lu, Qiushi Du, Wenjun Gao, Qihao Zhu, Dejian Yang, Zhibin Gou, Z. F. Wu, Fuli Luo, Chong Ruan",
+      "venue": "arXiv",
+      "year": 2024,
+      "url": [
+        "http://arxiv.org/abs/2408.08152v1"
+      ],
+      "abstract": "We introduce DeepSeek-Prover-V1.5, an open-source language model designed for theorem proving in Lean 4, which enhances DeepSeek-Prover-V1 by optimizing both training and inference processes. Pre-trained on DeepSeekMath-Base with specialization in formal mathematical languages, the model undergoes supervised fine-tuning using an enhanced formal theorem proving dataset derived from DeepSeek-Prover-V1. Further refinement is achieved through reinforcement learning from proof assistant feedback (RLPAF). Beyond the single-pass whole-proof generation approach of DeepSeek-Prover-V1, we propose RMaxTS, a variant of Monte-Carlo tree search that employs an intrinsic-reward-driven exploration strategy to generate diverse proof paths. DeepSeek-Prover-V1.5 demonstrates significant improvements over DeepSeek-Prover-V1, achieving new state-of-the-art results on the test set of the high school level miniF2F benchmark ($63.5\\%$) and the undergraduate level ProofNet benchmark ($25.3\\%$).",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-oc2rh2exp",
+      "title": "DeepSeek-Coder-V2: Breaking the Barrier of Closed-Source Models in Code Intelligence",
+      "authors": " DeepSeek-AI, Qihao Zhu, Daya Guo, Zhihong Shao, Dejian Yang, Peiyi Wang, Runxin Xu, Y. Wu, Yukun Li, Huazuo Gao, Shirong Ma, Wangding Zeng, Xiao Bi, Zihui Gu, Hanwei Xu, Damai Dai, Kai Dong, Liyue Zhang, Yishi Piao, Zhibin Gou, Zhenda Xie, Zhewen Hao, Bingxuan Wang, Junxiao Song, Deli Chen, Xin Xie, Kang Guan, Yuxiang You, Aixin Liu, Qiushi Du, Wenjun Gao, Xuan Lu, Qinyu Chen, Yaohui Wang, Chengqi Deng, Jiashi Li, Chenggang Zhao, Chong Ruan, Fuli Luo, Wenfeng Liang",
+      "venue": "arXiv",
+      "year": 2024,
+      "url": [
+        "http://arxiv.org/abs/2406.11931v1"
+      ],
+      "abstract": "We present DeepSeek-Coder-V2, an open-source Mixture-of-Experts (MoE) code language model that achieves performance comparable to GPT4-Turbo in code-specific tasks. Specifically, DeepSeek-Coder-V2 is further pre-trained from an intermediate checkpoint of DeepSeek-V2 with additional 6 trillion tokens. Through this continued pre-training, DeepSeek-Coder-V2 substantially enhances the coding and mathematical reasoning capabilities of DeepSeek-V2, while maintaining comparable performance in general language tasks. Compared to DeepSeek-Coder-33B, DeepSeek-Coder-V2 demonstrates significant advancements in various aspects of code-related tasks, as well as reasoning and general capabilities. Additionally, DeepSeek-Coder-V2 expands its support for programming languages from 86 to 338, while extending the context length from 16K to 128K. In standard benchmark evaluations, DeepSeek-Coder-V2 achieves superior performance compared to closed-source models such as GPT4-Turbo, Claude 3 Opus, and Gemini 1.5 Pro in coding and math benchmarks.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "arXiv-1755340616655-xlgd7vz5y",
+      "title": "DeepSeek-Coder: When the Large Language Model Meets Programming -- The Rise of Code Intelligence",
+      "authors": "Daya Guo, Qihao Zhu, Dejian Yang, Zhenda Xie, Kai Dong, Wentao Zhang, Guanting Chen, Xiao Bi, Y. Wu, Y. K. Li, Fuli Luo, Yingfei Xiong, Wenfeng Liang",
+      "venue": "arXiv",
+      "year": 2024,
+      "url": [
+        "http://arxiv.org/abs/2401.14196v2"
+      ],
+      "abstract": "The rapid development of large language models has revolutionized code intelligence in software development. However, the predominance of closed-source models has restricted extensive research and development. To address this, we introduce the DeepSeek-Coder series, a range of open-source code models with sizes from 1.3B to 33B, trained from scratch on 2 trillion tokens. These models are pre-trained on a high-quality project-level code corpus and employ a fill-in-the-blank task with a 16K window to enhance code generation and infilling. Our extensive evaluations demonstrate that DeepSeek-Coder not only achieves state-of-the-art performance among open-source code models across multiple benchmarks but also surpasses existing closed-source models like Codex and GPT-3.5. Furthermore, DeepSeek-Coder models are under a permissive license that allows for both research and unrestricted commercial use.",
+      "tldr": "",
+      "source": "arXiv"
+    },
+    {
+      "id": "CrossRef-1755340616655-ehmxbixm5",
+      "title": "The Innovation Algorithm: DeepSeek, Japan, and How Constraints Drive AI Breakthroughs",
+      "authors": "Unknown",
+      "venue": "Cross Labs, Cross-Compass",
+      "year": "Unknown",
+      "url": "https://doi.org/10.54854/ow2025.01",
+      "tldr": "",
+      "source": "CrossRef",
+      "citationCount": 0
+    }
+  ]
+}
